@@ -43,11 +43,6 @@
     "typescript": "^7.0.2",
     "vitest": "^5.0.1"
   },
-  "lint-staged": {
-    "{__tests__,src}/**/*.ts": [
-      "npm run fmt"
-    ]
-  },
   "homepage": "https://github.com/step-security/softprops-turnstyle#readme",
   "bugs": {
     "url": "https://github.com/step-security/softprops-turnstyle/issues"
